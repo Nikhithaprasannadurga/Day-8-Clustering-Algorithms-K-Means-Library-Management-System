@@ -1,0 +1,4 @@
+cluster,books_borrowed,visits_per_month,late_returns,avg_rating
+0,18.09,8.09,0.73,4.65
+1,3.45,2.0,0.73,3.7
+2,9.25,4.5,3.5,3.58
